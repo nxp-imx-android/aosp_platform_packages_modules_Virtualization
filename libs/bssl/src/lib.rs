@@ -22,6 +22,7 @@ mod cbb;
 mod digest;
 mod ec_key;
 mod hmac;
+mod util;
 
 pub use bssl_avf_error::{ApiName, Error, Result};
 pub use cbb::CbbFixed;
