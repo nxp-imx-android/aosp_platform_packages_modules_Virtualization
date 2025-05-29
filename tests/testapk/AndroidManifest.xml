@@ -22,6 +22,7 @@
     <queries>
         <package android:name="com.android.microdroid.vmshare_app" />
         <package android:name="com.android.microdroid.test_relaxed_rollback_protection_scheme" />
+        <package android:name="com.android.microdroid.test_enc_store_kek_on_ce" />
     </queries>
     <application />
     <instrumentation android:name="androidx.test.runner.AndroidJUnitRunner"
