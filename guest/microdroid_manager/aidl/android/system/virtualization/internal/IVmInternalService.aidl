@@ -16,6 +16,8 @@
 
 package android.system.virtualization.internal;
 
+import android.system.virtualizationcommon.Atom;
+
 /**
  * This interface supports communication from system
  * components (e.g. encryptedstore) back to microdroid manager.
@@ -23,6 +25,6 @@ package android.system.virtualization.internal;
 interface IVmInternalService {
     /** Socket name of the service IVmInternalService. */
     const String VM_INTERNAL_SERVICE_SOCKET_NAME = "vm_internal_service";
-    /** Report the failure fsck process to the host statsd service. */
-    void reportAtomFsckFailedToHost(in int exitCode);
+    /** Forward an atom the host statsd service. */
+    void forwardAtom(in Atom atom);
 }
