@@ -1,0 +1,53 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-05-28T02:46:20Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.26"
+  },
+  "name": "aosp_platform_packages_modules_Virtualization-android-16.0.0_2.0.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/43bf1b12-3dfd-46cf-9031-98c243f60a1f",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-43bf1b12-3dfd-46cf-9031-98c243f60a1f",
+      "name": "aosp_platform_packages_modules_Virtualization",
+      "versionInfo": "android-16.0.0_2.0.0",
+      "licenseConcluded": "(Apache-2.0)",
+      "licenseDeclared": "(Apache-2.0)",
+      "downloadLocation": "https://github.com/nxp-imx-android/aosp_platform_packages_modules_Virtualization",
+      "originator": "Organization: aosp_platform_packages_modules_Virtualization",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-43bf1b12-3dfd-46cf-9031-98c243f60a1f---97cbef22-22f8-4e81-b496-2cd44eb7eddd",
+      "name": "platform-packages-modules-Virtualization",
+      "versionInfo": "android-16.0.0_r4",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "homepage": "https://android.googlesource.com/platform/packages/modules/Virtualization",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: platform-packages-modules-Virtualization",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-43bf1b12-3dfd-46cf-9031-98c243f60a1f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-43bf1b12-3dfd-46cf-9031-98c243f60a1f",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-43bf1b12-3dfd-46cf-9031-98c243f60a1f---97cbef22-22f8-4e81-b496-2cd44eb7eddd"
+    }
+  ]
+}
